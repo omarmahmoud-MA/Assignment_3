@@ -1,0 +1,41 @@
+[
+  {
+    "name": "User 1",
+    "age": 27,
+    "email": "user@email.com"
+  },
+  {
+    "id": 2,
+    "name": "Ali",
+    "age": 20,
+    "email": "ali@gmail.com"
+  },
+  {
+    "name": "User 1",
+    "age": 27,
+    "email": "user1@email.com"
+  },
+  {
+    "name": "User 4",
+    "age": "thirty",
+    "email": "user4@email.com"
+  },
+  {
+    "name": "User 2",
+    "age": 30,
+    "email": "user2@email.com",
+    "id": null
+  },
+  {
+    "name": "User 3",
+    "age": 25,
+    "email": "user3@email.com",
+    "id": 1
+  },
+  {
+    "id": 2,
+    "name": "omar",
+    "age": 30,
+    "email": "omar@gmail.com"
+  }
+]
